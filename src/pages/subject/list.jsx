@@ -76,7 +76,7 @@ const SubjectList = () => {
         <div className="intro-row">
             <p>Quick access to essential metrics and management tools.</p>
 
-            <div className="action-row">
+            <div className="actions-row">
                 <div className="search-field">
                     <Search className="search-icon" />
                     <Input 
@@ -88,7 +88,7 @@ const SubjectList = () => {
                     />
                 </div>
 
-                <div className="flex gap-2 w-full sm:x-auto mt-3">
+                <div className="flex gap-2 w-full sm:x-auto">
                     <Select 
                         value={selectedDepartment} 
                         onValueChange={setSelectedDepartment}
