@@ -1,0 +1,27 @@
+
+export const MOCK_SUBJECTS = [
+  {
+    id: 1,
+    code: 'CS101',
+    name: 'Introduction to Computer Science',
+    department: 'Computer Science',
+    description: 'A foundational course covering programming basics, algorithms, and problem-solving techniques.',
+    createdAt: new Date().toISOString()
+  },
+  {
+    id: 2,
+    code: 'MATH201',
+    name: 'Calculus II',
+    department: 'Mathematics',
+    description: 'An intermediate calculus course focused on integration techniques and applications.',
+    createdAt: new Date().toISOString()
+  },
+  {
+    id: 3,
+    code: 'ENG205',
+    name: 'Technical Writing',
+    department: 'English',
+    description: 'A practical course on writing clear, professional technical documents for academic and workplace settings.',
+    createdAt: new Date().toISOString()
+  }
+];
